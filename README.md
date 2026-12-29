@@ -152,3 +152,7 @@ They need no admin rights and never write the real driver profiles. Apply and Re
 against an in-memory fake driver that models the NVAPI session (changes count only after Save).
 The real driver is only read, and the GUI is opened off-screen and rendered to a PNG
 (`-ScreenshotDir <folder>` keeps it). `-SkipDriver`, `-SkipGui` and `-Filter '*Restore*'` are available.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
