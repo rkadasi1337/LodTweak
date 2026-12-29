@@ -1,0 +1,11 @@
+# Keep every file byte for byte: the .ps1 files need UTF-8 BOM + CRLF and the .bat needs CRLF
+# (release\Build-Release.ps1 checks this). Git must not convert line endings.
+* -text
+
+# still show text diffs
+*.ps1  diff
+*.bat  diff
+*.cs   diff
+*.xaml diff
+*.md   diff
+*.txt  diff

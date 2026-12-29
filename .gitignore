@@ -1,0 +1,10 @@
+# build output (release\Build-Release.ps1); the ZIPs belong to releases, not to the source
+/dist/
+
+# local Claude Code settings
+/.claude/settings.local.json
+
+# compiled wrapper, logs, temp files
+*.dll
+*.log
+*.tmp
